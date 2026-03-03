@@ -1,0 +1,13 @@
+public class ktm {
+    public static void main(String[] args) {
+        String nama = "Samuel Reinaldo";
+        String nim = "105224013";
+        String prodi = "Ilmu Komputer";
+
+        System.out.println("========================");
+        System.out.println("Nama: [" + nama + "]");
+        System.out.println("NIM: [" + nim + "]");
+        System.out.println("Prodi: [" + prodi + "]");
+        System.out.println("========================");
+    }
+}
